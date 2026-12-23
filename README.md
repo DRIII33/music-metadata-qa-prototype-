@@ -1,5 +1,13 @@
 # Agentic Music Metadata QA & HITL Triage Prototype
 
+---
+
+### **Music Content Operations AIML Program Lead:** **Daniel Rodriguez III**
+
+### **Date:** December 23, 2026
+
+---
+
 A rules-first, confidence-gated music metadata quality-assurance pipeline designed to scale catalog curation safely. Deterministic Python rules catch exact schema, ISO 3901 ISRC, and rights/explicit hard-stops at zero LLM cost; an LLM triage layer handles ambiguous semantic defects; and a three-tier router reserves human-in-the-loop (HITL) review for edge cases and high-risk escalations.
 
 > **Data disclosure:** All records in this repository are synthetic/public-seeded DDEX-inspired metadata with controlled anomaly injection. No copyrighted audio, lyrics, or proprietary platform data are used.
