@@ -1,5 +1,13 @@
 # Executive Summary: Scaling Music Metadata QA with Confidence-Gated Triage
 
+---
+
+### **Music Content Operations AIML Program Lead:** **Daniel Rodriguez III**
+
+### **Date:** December 23, 2026
+
+---
+
 **Recommendation:** Pilot a rules-first, confidence-gated QA pipeline on **high-volume, low-blast-radius metadata defects** (casing/diacritic normalization, uncredited featuring extraction, and exact ISRC formatting) before expanding automation to semantic genre classification or rights/explicit workflows.
 
 ## 1. The Operational Problem
