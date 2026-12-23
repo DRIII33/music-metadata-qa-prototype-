@@ -26,15 +26,15 @@ flowchart LR
 Executed end-to-end against `data/raw_catalog.csv` (1,000 tracks, 10 injected defect classes) and the stratified 150-track `data/golden_eval_set.csv` using `local-calibrated-fallback-v1` / `triage_v1.0`:
 
 | Metric | Full Catalog (n=1,000) | Golden Set (n=150) | Release Gate | Status |
-|:---|:---:|:---:|:---:|:---|
+| :--- | :---: | :---: | :---: | :---: |
 | Precision | 85.9% | 86.9% | — | Baseline |
 | Recall | 98.4% | 97.3% | — | Strong |
-| F1 Score | 91.7% | 91.8% | ≥ 85.0% | Pass |
-| False Auto-Approve Rate (FAAR) | 1.41% | 3.03% | ≤ 2.00% | Hold (Calibrate) |
-| Risk Escalation Recall | 100.0% | 100.0% | ≥ 95.0% | Pass |
+| F1 Score | 91.7% | 91.8% | &ge; 85.0% | Pass |
+| False Auto-Approve Rate (FAAR) | 1.41% | 3.03% | &le; 2.00% | Hold (Calibrate) |
+| Risk Escalation Recall | 100.0% | 100.0% | &ge; 95.0% | Pass |
 | Tier 1 Auto-Approve Rate | 49.8% | 44.0% | — | Operational |
 | Tier 3 Escalation Rate | 14.0% | 21.3% | — | Conservative |
-| Dual-Reviewer Kappa (n=30) | — | 0.7982 | ≥ 0.800 | Hold (SOP Clarify) |
+| Dual-Reviewer Kappa (n=30) | — | 0.7982 | &ge; 0.800 | Hold (SOP Clarify) |
 | Est. Time Reduction (per 1k) | 68.6% | — | — | 34.3 hrs saved |
 | Avg Cost per Audit | $0.66 | — | — | incl. token est. |
 
