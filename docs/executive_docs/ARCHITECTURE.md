@@ -1,5 +1,13 @@
 # Pipeline Architecture & Technical Design
 
+---
+
+### **Music Content Operations AIML Program Lead:** **Daniel Rodriguez III**
+
+### **Date:** December 23, 2026
+
+---
+
 ## 1. System Data Flow
 
 1. **Ingestion (`raw_catalog`):** Immutable DDEX-inspired delivery records enter with `batch_id`, `record_id`, and UTC `ingested_at`. Ground-truth evaluation columns (`gt_*`) are strictly isolated from inference inputs.
