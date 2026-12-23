@@ -1,0 +1,2 @@
+eval_run_id,evaluated_at,prompt_version,ruleset_version,model_id,golden_sample_size,precision,recall,f1_score,false_auto_approve_rate,risk_escalation_recall,auto_approve_rate,escalation_rate,cohens_kappa,cost_per_1k_audits_usd,time_reduction_pct,all_gates_passed
+EVAL-20261222200500,2026-12-22T20:05:00Z,triage_v1.0,rules_v1.0,local-calibrated-fallback-v1,150,0.869,0.9733,0.9182,0.0303,1.0,0.44,0.2133,0.7982,659.85,68.6,False

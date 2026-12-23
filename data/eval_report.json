@@ -1,0 +1,191 @@
+{
+  "eval_run_id": "EVAL-20261222200500",
+  "evaluated_at": "2026-12-22T20:05:00Z",
+  "prompt_version": "triage_v1.0",
+  "model_id": "local-calibrated-fallback-v1",
+  "full_catalog_metrics": {
+    "n_records": 1000,
+    "confusion_matrix": {
+      "TP": 431,
+      "FP": 71,
+      "TN": 491,
+      "FN": 7
+    },
+    "precision": 0.8586,
+    "recall": 0.984,
+    "f1_score": 0.917,
+    "accuracy": 0.922,
+    "false_auto_approve_rate": 0.0141,
+    "risk_escalation_recall": 1.0,
+    "auto_approve_rate": 0.498,
+    "escalation_rate": 0.14,
+    "tier_counts": {
+      "TIER_1_AUTO_APPROVE": 498,
+      "TIER_3_ESCALATE": 140,
+      "TIER_2_HITL_REVIEW": 362
+    },
+    "per_anomaly_breakdown": {
+      "CASING_DIACRITIC_DRIFT": {
+        "total": 55,
+        "caught": 54,
+        "missed": 1,
+        "recall": 0.9818
+      },
+      "DUPLICATE_ISRC_COLLISION": {
+        "total": 54,
+        "caught": 54,
+        "missed": 0,
+        "recall": 1.0
+      },
+      "EXPLICIT_MISMATCH": {
+        "total": 23,
+        "caught": 23,
+        "missed": 0,
+        "recall": 1.0
+      },
+      "GENRE_DRIFT": {
+        "total": 36,
+        "caught": 33,
+        "missed": 3,
+        "recall": 0.9167
+      },
+      "ISRC_MALFORMED": {
+        "total": 56,
+        "caught": 54,
+        "missed": 2,
+        "recall": 0.9643
+      },
+      "ISRC_MISSING": {
+        "total": 43,
+        "caught": 42,
+        "missed": 1,
+        "recall": 0.9767
+      },
+      "REMASTER_VERSION_COLLISION": {
+        "total": 22,
+        "caught": 22,
+        "missed": 0,
+        "recall": 1.0
+      },
+      "SWAPPED_ARTIST_TITLE": {
+        "total": 55,
+        "caught": 55,
+        "missed": 0,
+        "recall": 1.0
+      },
+      "TERRITORY_RIGHTS_ANOMALY": {
+        "total": 15,
+        "caught": 15,
+        "missed": 0,
+        "recall": 1.0
+      },
+      "UNCREDITED_FEATURING": {
+        "total": 79,
+        "caught": 79,
+        "missed": 0,
+        "recall": 1.0
+      }
+    },
+    "llm_cost_usd": 0.102366
+  },
+  "golden_eval_metrics": {
+    "n_records": 150,
+    "confusion_matrix": {
+      "TP": 73,
+      "FP": 11,
+      "TN": 64,
+      "FN": 2
+    },
+    "precision": 0.869,
+    "recall": 0.9733,
+    "f1_score": 0.9182,
+    "accuracy": 0.9133,
+    "false_auto_approve_rate": 0.0303,
+    "risk_escalation_recall": 1.0,
+    "auto_approve_rate": 0.44,
+    "escalation_rate": 0.2133,
+    "tier_counts": {
+      "TIER_3_ESCALATE": 32,
+      "TIER_1_AUTO_APPROVE": 66,
+      "TIER_2_HITL_REVIEW": 52
+    },
+    "per_anomaly_breakdown": {
+      "CASING_DIACRITIC_DRIFT": {
+        "total": 7,
+        "caught": 7,
+        "missed": 0,
+        "recall": 1.0
+      },
+      "DUPLICATE_ISRC_COLLISION": {
+        "total": 9,
+        "caught": 9,
+        "missed": 0,
+        "recall": 1.0
+      },
+      "EXPLICIT_MISMATCH": {
+        "total": 7,
+        "caught": 7,
+        "missed": 0,
+        "recall": 1.0
+      },
+      "GENRE_DRIFT": {
+        "total": 9,
+        "caught": 8,
+        "missed": 1,
+        "recall": 0.8889
+      },
+      "ISRC_MALFORMED": {
+        "total": 8,
+        "caught": 7,
+        "missed": 1,
+        "recall": 0.875
+      },
+      "ISRC_MISSING": {
+        "total": 7,
+        "caught": 7,
+        "missed": 0,
+        "recall": 1.0
+      },
+      "REMASTER_VERSION_COLLISION": {
+        "total": 7,
+        "caught": 7,
+        "missed": 0,
+        "recall": 1.0
+      },
+      "SWAPPED_ARTIST_TITLE": {
+        "total": 7,
+        "caught": 7,
+        "missed": 0,
+        "recall": 1.0
+      },
+      "TERRITORY_RIGHTS_ANOMALY": {
+        "total": 7,
+        "caught": 7,
+        "missed": 0,
+        "recall": 1.0
+      },
+      "UNCREDITED_FEATURING": {
+        "total": 7,
+        "caught": 7,
+        "missed": 0,
+        "recall": 1.0
+      }
+    },
+    "llm_cost_usd": 0.016254
+  },
+  "cohens_kappa_calibration": 0.7982,
+  "roi_per_1k_tracks": {
+    "baseline_manual_hours": 50.0,
+    "agentic_hitl_hours": 15.71,
+    "hours_saved": 34.29,
+    "time_reduction_pct": 68.6,
+    "avg_cost_per_audit_usd": 0.6599,
+    "llm_cost_per_1k_usd": 0.1024
+  },
+  "release_gates": {
+    "f1_pass": true,
+    "risk_recall_pass": true,
+    "faar_pass": false,
+    "kappa_pass": false
+  }
+}

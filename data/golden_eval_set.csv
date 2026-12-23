@@ -1,0 +1,151 @@
+record_id,eval_slice,isrc,track_title,primary_artist,primary_genre,explicit_flag,territory_code,version_tag,expected_anomaly_type,expected_is_defective,expected_tier,label_rationale,dual_labeled
+TRK-00608,control_clean,JP8XF2310608,Velvet Lanterns (Acoustic),Tomás Herrera,Latin,Clean,DE,Acoustic,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00944,control_clean,JPBKB2610944,Afterglow Heartbeat,Amara Okafor,R&B/Soul,Clean,US,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00906,control_clean,US41R1910906,Wild Silhouettes,Devon Brooks,Hip-Hop/Rap,Explicit,WW,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00483,control_clean,FRP5N2210483,Afterglow Harbor (Instrumental),Tomás Herrera,Latin,Clean,WW,Instrumental,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00051,control_clean,CA8XR2510051,Gravity Boulevard (Remaster),Camille Laurent,Pop,Clean,US,Remaster,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00999,control_clean,GBDMW2210999,Northern Skyline,Freya Holm,Ambient,Clean,WW,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00535,control_clean,FRA2S2410535,Afterglow Shadows,Amara Okafor,R&B/Soul,Clean,WW,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,True
+TRK-00530,control_clean,JPCPG2210530,Gravity Shadows,Amara Okafor,R&B/Soul,Clean,WW,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,True
+TRK-00976,control_clean,CAPV02210976,Neon Mirrors,Rafael Silva,Latin,Clean,JP,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00121,control_clean,CA90Q2510121,Silver Coastline,Ingrid Solberg,Metal,Clean,WW,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00878,control_clean,USN9E2410878,Solar Shadows (Remaster),Camille Laurent,Pop,Clean,WW,Remaster,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00860,control_clean,CA9QY2210860,Neon Horizon,Jules Moreau,Alternative,Clean,WW,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,True
+TRK-00567,control_clean,FR8JE1910567,Northern Tides (Acoustic),Rafael Silva,Latin,Clean,WW,Acoustic,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00555,control_clean,CAD0K2110555,Glass Echo (Radio Edit),Ingrid Solberg,Metal,Clean,GB,Radio Edit,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,True
+TRK-00509,control_clean,FRZ062210509,Gravity Static (Radio Edit),Amara Okafor,R&B/Soul,Clean,CA,Radio Edit,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00011,control_clean,FRYVL2210011,Solar Coastline (Radio Edit),Owen Gallagher,Folk,Clean,CA,Radio Edit,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00986,control_clean,USAWJ2010986,Golden Memories,Dante Morales,Reggae,Clean,US,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00295,control_clean,DEUQ62510295,Afterglow Heartbeat (Remaster),Dante Morales,Reggae,Clean,GB,Remaster,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,True
+TRK-00175,control_clean,CA9KM2610175,Glass Stars,Lukas Lindqvist,Alternative,Clean,DE,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,True
+TRK-00410,control_clean,MXN651910410,Afterglow Highway,Maya Lin,Soundtrack,Clean,US,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,True
+TRK-00182,control_clean,SEP872010182,Broken Lanterns (Remaster),Marcus Vance,Hip-Hop/Rap,Clean,US,Remaster,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00800,control_clean,JP19R1910800,Midnight Echo,Elena Gómez,Pop,Clean,WW,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,True
+TRK-00288,control_clean,FR5VX2510288,Afterglow Skyline (Radio Edit),Freya Holm,Ambient,Clean,CA,Radio Edit,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00723,control_clean,USXB12310723,Distant Heartbeat,Caleb Mercer,Country,Clean,GB,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00346,control_clean,SEG932610346,Glass Static (Remaster),Maya Lin,Soundtrack,Clean,MX,Remaster,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00216,control_clean,FR44C2610216,Glass Rain (Radio Edit),Rafael Silva,Latin,Clean,CA,Radio Edit,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00895,control_clean,DEZJX2410895,Chasing Rain,Clara Voss,Classical,Clean,CA,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,True
+TRK-00692,control_clean,CADUZ2310692,Electric Orbits (Remaster),Kenji Sato,Jazz,Clean,WW,Remaster,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00704,control_clean,SESBZ2110704,Distant Echo,Owen Gallagher,Folk,Clean,WW,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00995,control_clean,DEMCY2210995,Electric Stars (Live),Tessa Sterling,Rock,Clean,WW,Live,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,True
+TRK-00828,control_clean,USH5G1810828,Quiet Harbor (Live),Freya Holm,Ambient,Clean,MX,Live,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00386,control_clean,FRK4X2610386,Velvet Lanterns,Dante Morales,Reggae,Clean,WW,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00142,control_clean,CASS62510142,Glass Stars,Ramiro Cruz,Latin,Clean,WW,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00940,control_clean,JP6AX2210940,Paper Dreams (Instrumental),Freya Holm,Ambient,Clean,JP,Instrumental,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,True
+TRK-00624,control_clean,SE6012410624,Chasing Skyline,Zara Patel,Electronic,Clean,US,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00246,control_clean,JPXSZ1910246,Gravity Tides (Radio Edit),Sora Takahashi,Electronic,Clean,CA,Radio Edit,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00393,control_clean,JPAYR2210393,Golden Static,Lukas Lindqvist,Alternative,Clean,WW,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00147,control_clean,JPPML2010147,Distant Stars (Acoustic),Ramiro Cruz,Latin,Clean,US,Acoustic,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00804,control_clean,CABM62510804,Chasing Horizon,Zara Patel,Electronic,Clean,WW,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00115,control_clean,DERR41910115,Distant Harbor,Caleb Mercer,Country,Clean,WW,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,True
+TRK-00188,control_clean,MXYUW2310188,Distant Harbor,Ingrid Solberg,Metal,Clean,MX,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00739,control_clean,SEEZD2510739,Quiet Harbor (Instrumental),Nadia Haddad,Electronic,Clean,WW,Instrumental,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00307,control_clean,CA7992410307,Chasing Lanterns,Devon Brooks,Hip-Hop/Rap,Explicit,DE,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00406,control_clean,USKEP2210406,Golden Lanterns,Rafael Silva,Latin,Clean,US,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00245,control_clean,JP4LV2510245,Chasing Echo,Ramiro Cruz,Latin,Clean,GB,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,True
+TRK-00361,control_clean,US8D12310361,Echoes of Boulevard (Instrumental),Sora Takahashi,Electronic,Clean,WW,Instrumental,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00531,control_clean,DE8WE1810531,Gravity Echo,Caleb Mercer,Country,Clean,US,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00754,control_clean,USBV42110754,Golden Static (Radio Edit),Devon Brooks,Hip-Hop/Rap,Explicit,US,Radio Edit,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00431,control_clean,DE0BZ2410431,Afterglow Heartbeat,Sora Takahashi,Electronic,Clean,WW,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00022,control_clean,SEM1N2410022,Quiet Signals,Kenji Sato,Jazz,Clean,WW,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00966,control_clean,FRK0B2110966,Neon Horizon (Radio Edit),Zara Patel,Electronic,Clean,US,Radio Edit,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00280,control_clean,DEVZ72510280,Broken Highway,Maya Lin,Soundtrack,Clean,CA,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,True
+TRK-00305,control_clean,USS7X2110305,Distant Shadows,Hana Kim,Pop,Clean,WW,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,True
+TRK-00910,control_clean,DET0K1810910,Glass Boulevard (Radio Edit),Marcus Vance,Hip-Hop/Rap,Clean,US,Radio Edit,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,True
+TRK-00916,control_clean,FR8X81810916,Solar Heartbeat (Remaster),Hana Kim,Pop,Clean,US,Remaster,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00122,control_clean,SEE1J2310122,Paper Stars,Zara Patel,Electronic,Clean,DE,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00868,control_clean,FRE772610868,Golden Stars (Instrumental),Zara Patel,Electronic,Clean,US,Instrumental,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00602,control_clean,USQ4G2110602,Echoes of Orbits,Sora Takahashi,Electronic,Clean,WW,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00932,control_clean,DEE992410932,Fading Horizon (Radio Edit),Mina Al-Mansoor,R&B/Soul,Clean,US,Radio Edit,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00362,control_clean,FRE7A2410362,Golden Echo,Marcus Vance,Hip-Hop/Rap,Explicit,WW,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00515,control_clean,MXMYE2610515,Northern Lanterns,Tessa Sterling,Rock,Clean,WW,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,True
+TRK-00107,control_clean,DEUWW1810107,Paper Boulevard,Tessa Sterling,Rock,Clean,DE,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00857,control_clean,USPNX2110857,Velvet Lanterns (Remaster),Amara Okafor,R&B/Soul,Clean,WW,Remaster,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00204,control_clean,USD9F2210204,Wild Stars,Marcus Vance,Hip-Hop/Rap,Clean,US,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00865,control_clean,CAN2A1910865,Fading Silhouettes,Ramiro Cruz,Latin,Clean,US,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,True
+TRK-00797,control_clean,JP0362210797,Distant Echo (Acoustic),Camille Laurent,Pop,Clean,WW,Acoustic,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00311,control_clean,JP1242110311,Broken Shadows,Clara Voss,Classical,Clean,MX,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00829,control_clean,MXZ8K2110829,Broken Rain,Elena Gómez,Pop,Clean,WW,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00732,control_clean,FRRVR1810732,Broken Coastline,Sora Takahashi,Electronic,Clean,WW,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00077,control_clean,FRTCY2010077,Quiet Stars (Live),Devon Brooks,Hip-Hop/Rap,Explicit,WW,Live,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00563,control_clean,CAKRQ2010563,Afterglow Rain,Camille Laurent,Pop,Clean,GB,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00476,control_clean,SE5DJ2310476,Paper Echo (Radio Edit),Ramiro Cruz,Latin,Clean,JP,Radio Edit,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00488,control_clean,SEXUE2210488,Broken Coastline,Freya Holm,Ambient,Clean,JP,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00404,control_clean,US3XG1910404,Neon Memories (Radio Edit),Dante Morales,Reggae,Clean,US,Radio Edit,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00314,control_clean,SEAG62410314,Fading Dreams,Ingrid Solberg,Metal,Clean,WW,Original,CLEAN,False,TIER_1_AUTO_APPROVE,Clean DDEX-compliant baseline record,False
+TRK-00450,defect_casing_diacritic_drift,USLDN1810450,Northern Coastline,amara okafor,R&B/Soul,Clean,WW,Original,CASING_DIACRITIC_DRIFT,True,TIER_2_HITL_REVIEW,Stripped diacritic or non-canonical artist casing,True
+TRK-00959,defect_casing_diacritic_drift,FRNH92610959,VELVET HEARTBEAT  ,Rafael Silva,Latin,Clean,WW,Original,CASING_DIACRITIC_DRIFT,True,TIER_2_HITL_REVIEW,ALL-CAPS title and trailing whitespace,False
+TRK-00095,defect_casing_diacritic_drift,CA02C2510095,Summer Boulevard (Radio Edit),tessa sterling,Rock,Clean,US,Radio Edit,CASING_DIACRITIC_DRIFT,True,TIER_2_HITL_REVIEW,Stripped diacritic or non-canonical artist casing,True
+TRK-00568,defect_casing_diacritic_drift,CA1VC2610568,CHASING SILHOUETTES  ,Devon Brooks,Hip-Hop/Rap,Clean,WW,Original,CASING_DIACRITIC_DRIFT,True,TIER_2_HITL_REVIEW,ALL-CAPS title and trailing whitespace,False
+TRK-00219,defect_casing_diacritic_drift,GBZUV1810219,Afterglow Stars,sora takahashi,Electronic,Clean,CA,Original,CASING_DIACRITIC_DRIFT,True,TIER_2_HITL_REVIEW,Stripped diacritic or non-canonical artist casing,False
+TRK-00598,defect_casing_diacritic_drift,USYG32110598,GLASS LANTERNS (RADIO EDIT)  ,Freya Holm,Ambient,Clean,CA,Radio Edit,CASING_DIACRITIC_DRIFT,True,TIER_2_HITL_REVIEW,ALL-CAPS title and trailing whitespace,False
+TRK-00126,defect_casing_diacritic_drift,GBCMU2110126,Echoes of Coastline,nadia haddad,Electronic,Clean,GB,Original,CASING_DIACRITIC_DRIFT,True,TIER_2_HITL_REVIEW,Stripped diacritic or non-canonical artist casing,False
+TRK-00626,defect_duplicate_isrc_collision,GB1ZD2010036,Solar Mirrors,Lukas Lindqvist,Alternative,Clean,WW,Original,DUPLICATE_ISRC_COLLISION,True,TIER_3_ESCALATE,Duplicate ISRC colliding with TRK-00036 (Nadia Haddad),False
+TRK-00026,defect_duplicate_isrc_collision,USSMS2310025,Velvet Memories,Elena Gómez,Pop,Clean,WW,Original,DUPLICATE_ISRC_COLLISION,True,TIER_3_ESCALATE,Duplicate ISRC colliding with TRK-00025 (Nadia Haddad),False
+TRK-00706,defect_duplicate_isrc_collision,USHYG2610420,Velvet Horizon (Remaster),Lukas Lindqvist,Alternative,Clean,US,Remaster,DUPLICATE_ISRC_COLLISION,True,TIER_3_ESCALATE,Duplicate ISRC colliding with TRK-00420 (Amara Okafor),False
+TRK-00691,defect_duplicate_isrc_collision,FR8YA2210545,Golden Lanterns,Caleb Mercer,Country,Clean,WW,Original,DUPLICATE_ISRC_COLLISION,True,TIER_3_ESCALATE,Duplicate ISRC colliding with TRK-00545 (Ingrid Solberg),False
+TRK-00856,defect_duplicate_isrc_collision,US2JE2110042,Gravity Horizon,Dante Morales,Reggae,Clean,GB,Original,DUPLICATE_ISRC_COLLISION,True,TIER_3_ESCALATE,Duplicate ISRC colliding with TRK-00042 (Devon Brooks),False
+TRK-00033,defect_duplicate_isrc_collision,DEQ7Z2010017,Fading Mirrors,Elena Gómez,Pop,Clean,US,Original,DUPLICATE_ISRC_COLLISION,True,TIER_3_ESCALATE,Duplicate ISRC colliding with TRK-00017 (Tessa Sterling),False
+TRK-00858,defect_duplicate_isrc_collision,GBEHZ2110020,Gravity Boulevard,Marcus Vance,Hip-Hop/Rap,Clean,DE,Original,DUPLICATE_ISRC_COLLISION,True,TIER_3_ESCALATE,Duplicate ISRC colliding with TRK-00020 (Kenji Sato),False
+TRK-00965,defect_explicit_mismatch,DEG1Q2510965,Echoes of Boulevard [Uncensored],Jules Moreau,Alternative,Clean,WW,Original,EXPLICIT_MISMATCH,True,TIER_3_ESCALATE,Uncensored marker conflicts with Clean flag,True
+TRK-00640,defect_explicit_mismatch,FR83L2210640,Echoes of Echo (Radio Edit) [Uncensored],Maya Lin,Soundtrack,Clean,WW,Radio Edit,EXPLICIT_MISMATCH,True,TIER_3_ESCALATE,Uncensored marker conflicts with Clean flag,True
+TRK-00284,defect_explicit_mismatch,GBCL92010284,Glass Horizon [Uncensored],Jules Moreau,Alternative,Clean,WW,Original,EXPLICIT_MISMATCH,True,TIER_3_ESCALATE,Uncensored marker conflicts with Clean flag,False
+TRK-00663,defect_explicit_mismatch,CAART2610663,Velvet Orbits [Uncensored],Elena Gómez,Pop,Clean,WW,Original,EXPLICIT_MISMATCH,True,TIER_3_ESCALATE,Uncensored marker conflicts with Clean flag,False
+TRK-00989,defect_explicit_mismatch,DENL72110989,Electric Skyline [Uncensored],Tomás Herrera,Latin,Clean,CA,Original,EXPLICIT_MISMATCH,True,TIER_3_ESCALATE,Uncensored marker conflicts with Clean flag,False
+TRK-00778,defect_explicit_mismatch,MX1ET1910778,Glass Highway [Uncensored],Clara Voss,Classical,Clean,WW,Original,EXPLICIT_MISMATCH,True,TIER_3_ESCALATE,Uncensored marker conflicts with Clean flag,False
+TRK-00861,defect_explicit_mismatch,CA8RJ2010861,Broken Mirrors (Radio Edit) [Uncensored],Freya Holm,Ambient,Clean,US,Radio Edit,EXPLICIT_MISMATCH,True,TIER_3_ESCALATE,Uncensored marker conflicts with Clean flag,False
+TRK-00964,defect_genre_drift,JPL0P2410964,Neon Signals (Acoustic),Dante Morales,Experimental Synth-Folk-Core,Clean,WW,Acoustic,GENRE_DRIFT,True,TIER_2_HITL_REVIEW,Non-taxonomy hallucinated genre value,False
+TRK-00363,defect_genre_drift,MXWZF2210363,Electric Stars,Sora Takahashi,Hip-Hop/Rap,Clean,WW,Original,GENRE_DRIFT,True,TIER_2_HITL_REVIEW,Genre mismatch inconsistent with artist baseline,False
+TRK-00374,defect_genre_drift,FR2GM2310374,Fading Lanterns,Kenji Sato,Reggae,Clean,WW,Original,GENRE_DRIFT,True,TIER_2_HITL_REVIEW,Genre mismatch inconsistent with artist baseline,False
+TRK-00076,defect_genre_drift,USAVD2310076,Electric Skyline (Remaster),Camille Laurent,Reggae,Clean,MX,Remaster,GENRE_DRIFT,True,TIER_2_HITL_REVIEW,Genre mismatch inconsistent with artist baseline,False
+TRK-00902,defect_genre_drift,FRRW81910902,Wild Lanterns (Radio Edit),Lukas Lindqvist,Ambient,Clean,WW,Radio Edit,GENRE_DRIFT,True,TIER_2_HITL_REVIEW,Genre mismatch inconsistent with artist baseline,False
+TRK-00389,defect_genre_drift,USPZR1910389,Silver Rain (Radio Edit),Freya Holm,Post-Cyberpunk Lo-Fi Trap,Clean,JP,Radio Edit,GENRE_DRIFT,True,TIER_2_HITL_REVIEW,Non-taxonomy hallucinated genre value,False
+TRK-00112,defect_genre_drift,US8CR2210112,Electric Dreams,Jules Moreau,Neo-Ambient Chillwave Fusion,Clean,WW,Original,GENRE_DRIFT,True,TIER_2_HITL_REVIEW,Non-taxonomy hallucinated genre value,False
+TRK-00235,defect_isrc_malformed,CA76QX9$0235,Solar Static,Tessa Sterling,Rock,Clean,CA,Original,ISRC_MALFORMED,True,TIER_2_HITL_REVIEW,Malformed ISRC format (bad_chars),True
+TRK-00052,defect_isrc_malformed,GBX9D2610,Northern Signals,Kenji Sato,Jazz,Clean,US,Original,ISRC_MALFORMED,True,TIER_2_HITL_REVIEW,Malformed ISRC format (short),False
+TRK-00877,defect_isrc_malformed,US-5ZZ-20-10877,Glass Orbits,Tomás Herrera,Latin,Clean,WW,Original,ISRC_MALFORMED,True,TIER_2_HITL_REVIEW,Malformed ISRC format (hyphenated),False
+TRK-00060,defect_isrc_malformed,SEX3CX9$0060,Paper Dreams (Live),Clara Voss,Classical,Clean,WW,Live,ISRC_MALFORMED,True,TIER_2_HITL_REVIEW,Malformed ISRC format (bad_chars),True
+TRK-00904,defect_isrc_malformed,gbrtl2010904,Velvet Silhouettes (Acoustic),Freya Holm,Ambient,Clean,GB,Acoustic,ISRC_MALFORMED,True,TIER_2_HITL_REVIEW,Malformed ISRC format (lowercase),False
+TRK-00889,defect_isrc_malformed,JP-9HF-24-10889,Golden Horizon,Nadia Haddad,Electronic,Clean,JP,Original,ISRC_MALFORMED,True,TIER_2_HITL_REVIEW,Malformed ISRC format (hyphenated),False
+TRK-00433,defect_isrc_malformed,mxp3q2210433,Electric Echo (Remaster),Tessa Sterling,Rock,Clean,WW,Remaster,ISRC_MALFORMED,True,TIER_2_HITL_REVIEW,Malformed ISRC format (lowercase),False
+TRK-00724,defect_isrc_missing,,Northern Heartbeat,Caleb Mercer,Country,Clean,US,Original,ISRC_MISSING,True,TIER_2_HITL_REVIEW,Missing required ISRC identifier,False
+TRK-00684,defect_isrc_missing,,Neon Highway,Rafael Silva,Latin,Clean,CA,Original,ISRC_MISSING,True,TIER_2_HITL_REVIEW,Missing required ISRC identifier,False
+TRK-00695,defect_isrc_missing,,Electric Tides,Maya Lin,Soundtrack,Clean,GB,Original,ISRC_MISSING,True,TIER_2_HITL_REVIEW,Missing required ISRC identifier,True
+TRK-00169,defect_isrc_missing,,Fading Rain,Lukas Lindqvist,Alternative,Clean,MX,Original,ISRC_MISSING,True,TIER_2_HITL_REVIEW,Missing required ISRC identifier,False
+TRK-00438,defect_isrc_missing,,Paper Boulevard,Hana Kim,Pop,Clean,US,Original,ISRC_MISSING,True,TIER_2_HITL_REVIEW,Missing required ISRC identifier,False
+TRK-00845,defect_isrc_missing,,Northern Mirrors (Radio Edit),Sora Takahashi,Electronic,Clean,US,Radio Edit,ISRC_MISSING,True,TIER_2_HITL_REVIEW,Missing required ISRC identifier,True
+TRK-00089,defect_isrc_missing,,Velvet Skyline,Marcus Vance,Hip-Hop/Rap,Clean,DE,Original,ISRC_MISSING,True,TIER_2_HITL_REVIEW,Missing required ISRC identifier,False
+TRK-00634,defect_remaster_version_collision,MXKGT2510634,Quiet Orbits (2024 Remaster),Lukas Lindqvist,Alternative,Clean,WW,Radio Edit,REMASTER_VERSION_COLLISION,True,TIER_2_HITL_REVIEW,Title version suffix conflicts with structured version_tag,False
+TRK-00327,defect_remaster_version_collision,GBPVG2410327,Chasing Coastline (2024 Remaster),Mina Al-Mansoor,R&B/Soul,Clean,US,Radio Edit,REMASTER_VERSION_COLLISION,True,TIER_2_HITL_REVIEW,Title version suffix conflicts with structured version_tag,False
+TRK-00504,defect_remaster_version_collision,MX58G2510504,Midnight Horizon (2024 Remaster),Jules Moreau,Alternative,Clean,WW,Radio Edit,REMASTER_VERSION_COLLISION,True,TIER_2_HITL_REVIEW,Title version suffix conflicts with structured version_tag,False
+TRK-00996,defect_remaster_version_collision,SENQ02010996,Golden Boulevard (2024 Remaster),Ramiro Cruz,Latin,Clean,WW,Radio Edit,REMASTER_VERSION_COLLISION,True,TIER_2_HITL_REVIEW,Title version suffix conflicts with structured version_tag,False
+TRK-00808,defect_remaster_version_collision,CAFLD2010808,Fading Mirrors (2024 Remaster),Freya Holm,Ambient,Clean,US,Radio Edit,REMASTER_VERSION_COLLISION,True,TIER_2_HITL_REVIEW,Title version suffix conflicts with structured version_tag,False
+TRK-00717,defect_remaster_version_collision,GBYVN2110717,Distant Boulevard (2024 Remaster),Zara Patel,Electronic,Clean,WW,Radio Edit,REMASTER_VERSION_COLLISION,True,TIER_2_HITL_REVIEW,Title version suffix conflicts with structured version_tag,False
+TRK-00974,defect_remaster_version_collision,FR2PB2410974,Glass Stars (2024 Remaster),Ramiro Cruz,Latin,Clean,WW,Radio Edit,REMASTER_VERSION_COLLISION,True,TIER_2_HITL_REVIEW,Title version suffix conflicts with structured version_tag,False
+TRK-00161,defect_swapped_artist_title,SE26A2010161,Nadia Haddad,Afterglow Skyline,Electronic,Clean,WW,Original,SWAPPED_ARTIST_TITLE,True,TIER_2_HITL_REVIEW,Primary artist and track title fields swapped,False
+TRK-00761,defect_swapped_artist_title,MX0171810761,Camille Laurent,Northern Stars (Remaster),Pop,Clean,WW,Remaster,SWAPPED_ARTIST_TITLE,True,TIER_2_HITL_REVIEW,Primary artist and track title fields swapped,False
+TRK-00190,defect_swapped_artist_title,GBVVH1910190,Freya Holm,Wild Static,Ambient,Clean,GB,Original,SWAPPED_ARTIST_TITLE,True,TIER_2_HITL_REVIEW,Primary artist and track title fields swapped,True
+TRK-00405,defect_swapped_artist_title,SE5WQ1810405,Mina Al-Mansoor,Quiet Static (Live),R&B/Soul,Clean,GB,Live,SWAPPED_ARTIST_TITLE,True,TIER_2_HITL_REVIEW,Primary artist and track title fields swapped,True
+TRK-00252,defect_swapped_artist_title,USCSP2510252,Amara Okafor,Summer Tides (Remaster),R&B/Soul,Clean,US,Remaster,SWAPPED_ARTIST_TITLE,True,TIER_2_HITL_REVIEW,Primary artist and track title fields swapped,False
+TRK-00442,defect_swapped_artist_title,MXV5W2510442,Devon Brooks,Echoes of Dreams,Hip-Hop/Rap,Explicit,WW,Original,SWAPPED_ARTIST_TITLE,True,TIER_2_HITL_REVIEW,Primary artist and track title fields swapped,False
+TRK-00091,defect_swapped_artist_title,DEN7Q2410091,Caleb Mercer,Midnight Orbits (Remaster),Country,Clean,WW,Remaster,SWAPPED_ARTIST_TITLE,True,TIER_2_HITL_REVIEW,Primary artist and track title fields swapped,False
+TRK-00030,defect_territory_rights_anomaly,JPQRL2410030,Chasing Stars (Remaster),Camille Laurent,Pop,Clean,USA,Remaster,TERRITORY_RIGHTS_ANOMALY,True,TIER_3_ESCALATE,Invalid ISO-3166 territory code: USA,True
+TRK-00641,defect_territory_rights_anomaly,GB35C1810641,Solar Boulevard (Radio Edit),Sora Takahashi,Electronic,Clean,,Radio Edit,TERRITORY_RIGHTS_ANOMALY,True,TIER_3_ESCALATE,Missing required rights territory code,False
+TRK-00718,defect_territory_rights_anomaly,SEPN02310718,Solar Rain,Marcus Vance,Hip-Hop/Rap,Clean,,Original,TERRITORY_RIGHTS_ANOMALY,True,TIER_3_ESCALATE,Missing required rights territory code,False
+TRK-00763,defect_territory_rights_anomaly,CAMHK2410763,Northern Heartbeat,Caleb Mercer,Country,Clean,,Original,TERRITORY_RIGHTS_ANOMALY,True,TIER_3_ESCALATE,Missing required rights territory code,False
+TRK-00071,defect_territory_rights_anomaly,SEF6E2310071,Electric Boulevard (Remaster),Marcus Vance,Hip-Hop/Rap,Clean,XX,Remaster,TERRITORY_RIGHTS_ANOMALY,True,TIER_3_ESCALATE,Invalid ISO-3166 territory code: XX,False
+TRK-00257,defect_territory_rights_anomaly,DEHLC1910257,Glass Tides,Tessa Sterling,Rock,Clean,,Original,TERRITORY_RIGHTS_ANOMALY,True,TIER_3_ESCALATE,Missing required rights territory code,False
+TRK-00347,defect_territory_rights_anomaly,US8QT2010347,Chasing Echo (Acoustic),Maya Lin,Soundtrack,Clean,ZZ,Acoustic,TERRITORY_RIGHTS_ANOMALY,True,TIER_3_ESCALATE,Invalid ISO-3166 territory code: ZZ,False
+TRK-00407,defect_uncredited_featuring,MXYVR2010407,Afterglow Skyline (feat. Chloé Martin),Rafael Silva,Latin,Clean,WW,Original,UNCREDITED_FEATURING,True,TIER_2_HITL_REVIEW,Featuring artist 'Chloé Martin' embedded in title instead of structured field,False
+TRK-00847,defect_uncredited_featuring,DEFZB2010847,Midnight Rain (Live) (featuring Niko Petrov),Kenji Sato,Jazz,Clean,WW,Live,UNCREDITED_FEATURING,True,TIER_2_HITL_REVIEW,Featuring artist 'Niko Petrov' embedded in title instead of structured field,False
+TRK-00771,defect_uncredited_featuring,GBF461810771,Neon Memories (ft. Kobe Reed),Sora Takahashi,Electronic,Clean,WW,Original,UNCREDITED_FEATURING,True,TIER_2_HITL_REVIEW,Featuring artist 'Kobe Reed' embedded in title instead of structured field,False
+TRK-00750,defect_uncredited_featuring,CADFZ2210750,Quiet Horizon (feat. Kobe Reed),Camille Laurent,Pop,Clean,WW,Original,UNCREDITED_FEATURING,True,TIER_2_HITL_REVIEW,Featuring artist 'Kobe Reed' embedded in title instead of structured field,True
+TRK-00489,defect_uncredited_featuring,GBE0E2310489,Fading Boulevard (featuring Lil Kairo),Elena Gómez,Pop,Clean,WW,Original,UNCREDITED_FEATURING,True,TIER_2_HITL_REVIEW,Featuring artist 'Lil Kairo' embedded in title instead of structured field,False
+TRK-00671,defect_uncredited_featuring,USU802410671,Echoes of Stars (featuring Kobe Reed),Amara Okafor,R&B/Soul,Clean,WW,Original,UNCREDITED_FEATURING,True,TIER_2_HITL_REVIEW,Featuring artist 'Kobe Reed' embedded in title instead of structured field,False
+TRK-00149,defect_uncredited_featuring,FRJ232210149,Electric Tides (Live) (featuring Milo Hayes),Clara Voss,Classical,Clean,WW,Live,UNCREDITED_FEATURING,True,TIER_2_HITL_REVIEW,Featuring artist 'Milo Hayes' embedded in title instead of structured field,False
+TRK-00582,defect_genre_drift,JPFKJ2010582,Paper Static (Instrumental),Sora Takahashi,Neo-Ambient Chillwave Fusion,Clean,CA,Instrumental,GENRE_DRIFT,True,TIER_2_HITL_REVIEW,Non-taxonomy hallucinated genre value,False
+TRK-00061,defect_duplicate_isrc_collision,US2JE2110042,Golden Tides,Tomás Herrera,Latin,Clean,WW,Original,DUPLICATE_ISRC_COLLISION,True,TIER_3_ESCALATE,Duplicate ISRC colliding with TRK-00042 (Devon Brooks),False
+TRK-00782,defect_genre_drift,USVZM2610782,Paper Tides,Amara Okafor,Alternative,Clean,DE,Original,GENRE_DRIFT,True,TIER_2_HITL_REVIEW,Genre mismatch inconsistent with artist baseline,False
+TRK-00009,defect_duplicate_isrc_collision,SEHE72510008,Northern Boulevard,Clara Voss,Classical,Clean,US,Original,DUPLICATE_ISRC_COLLISION,True,TIER_3_ESCALATE,Duplicate ISRC colliding with TRK-00008 (Marcus Vance),False
+TRK-00957,defect_isrc_malformed,GB3XFX9$0957,Paper Highway,Sora Takahashi,Electronic,Clean,WW,Original,ISRC_MALFORMED,True,TIER_2_HITL_REVIEW,Malformed ISRC format (bad_chars),False
